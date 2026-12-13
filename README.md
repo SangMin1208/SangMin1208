@@ -4,4 +4,4 @@ My research interest is Large Language Models for healthcare, especially fine-tu
 
 Previously, I was an undergraduate researcher at the Vision and Learning Lab (UVLL), UNIST, working on 3D computer vision and human mesh recovery, and at the Multiscale Lab, JBNU.
 
-📫 sm.lee@kaist.ac.kr · 🌐 sangmin1208.github.io
+📫 sm.lee@kaist.ac.kr · 🌐 sangmin.github.io
